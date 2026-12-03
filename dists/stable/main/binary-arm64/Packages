@@ -228,3 +228,24 @@ Size: 3337846
 MD5sum: cc34505134a85cbbc044c05e49f7473e
 SHA1: b4d4343a99f452f48a872fa1458b9f69d22ab4fa
 SHA256: cf0ab3d6ec9879ddf65dc0366709367d096383ffbaf91a9766817f78ae60ecb8
+
+Package: twill-studio
+Version: 0.9.4
+Section: sound
+Priority: optional
+Architecture: arm64
+Depends: sndstation, libc6 (>= 2.27), libsdl2-2.0-0 (>= 2.0.20), libasound2t64 | libasound2
+Maintainer: Liminal Kid <liminalkid17@gmail.com>
+Installed-Size: 7126
+Homepage: https://github.com/LiminalKid/TwillStudio
+Sndstation-Kind: app
+Description: Piano-roll groovebox for sndstation handhelds
+ Twill Studio makes songs with synths, drums and samples: eight tracks, a piano
+ roll, an arranger and a mixer, all played from the handheld's buttons or a
+ MIDI keyboard. Listed in the sndstation launcher once installed; songs,
+ samples and renders are kept in ~/TwillStudio.
+Filename: pool/main/t/twill-studio/twill-studio_0.9.4_arm64.deb
+Size: 3320850
+MD5sum: d170edea2455b37a9422eb15108743e3
+SHA1: 66d866ff6cb7bab562622dbbe77f9c8341d31b90
+SHA256: 3d821415f8d9112e424bd16bb155851a24c69a4b7ca41d2f712630da7b1db304
