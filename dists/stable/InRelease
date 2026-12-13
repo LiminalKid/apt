@@ -5,27 +5,27 @@ Origin: Liminal Kid
 Label: Liminal Kid
 Suite: stable
 Codename: stable
-Date: Wed, 09 Dec 2026 21:14:12 GMT
+Date: Sun, 13 Dec 2026 13:40:25 GMT
 Architectures: arm64
 Components: main
 Description: Liminal Kid's apps for sndstation handhelds
 MD5Sum:
- c89f61129e94965612850d5b3fd4fbc9    13529 main/binary-arm64/Packages
- 113b5b064defd62ca07b19b482e7e6b0     2143 main/binary-arm64/Packages.gz
+ c4cf923e30d34b2dd3f1f194f8c075e4    14431 main/binary-arm64/Packages
+ 427a227d2a45a379f3835471c09f5319     2251 main/binary-arm64/Packages.gz
 SHA1:
- 0e8bd6a5a21e44833fa11a13d2ed01af162ad70e    13529 main/binary-arm64/Packages
- 52aa02781016d60e9e3e5de7f18b98e393b9dfdf     2143 main/binary-arm64/Packages.gz
+ 4277c55289772af3a5c993d273fbb2b83e5e3664    14431 main/binary-arm64/Packages
+ 63985d55d3a2672c337adc4e57a206d99a599314     2251 main/binary-arm64/Packages.gz
 SHA256:
- cf10b11e30c2bc01ec8ca8e82abf85b9806e7d3a2c507f04a74093ae426e42bd    13529 main/binary-arm64/Packages
- 84b7cd3640cc3190bfe96c42c8fe7a290ad911c6cc5cf69b8e8b8daa33e06955     2143 main/binary-arm64/Packages.gz
+ 19b6398b13bc6339a66b0d3c494de126795e193be3e9e530a8c9358188779b02    14431 main/binary-arm64/Packages
+ f4766b4dede511742286d0e5171c0f03e3e914b79f0a97be4d9be758b39f5357     2251 main/binary-arm64/Packages.gz
 SHA512:
- abcde8a69d04665d4146dbb421abd88a41f275182d2a586892abf773680b3706014def355b78f9fab41c3c0b41b96ecc512daf011d294de79306e24e64052368    13529 main/binary-arm64/Packages
- 89215bfb74a62323b60e5184c7e3cbba9b0f2dbf2dc7026bd24a6c89cc7121c254ed2609a7cc20679b329a605b2317a7ca6ffc53a357707777f566fced1c35db     2143 main/binary-arm64/Packages.gz
+ 241e92a144fdb806407f6d9c5889fac96486205ca73a0912f64a82253694c75a392b2714a634c5ad49c0bb0623ac902bab81a27b3b7d3ca50b2da81bacb44561    14431 main/binary-arm64/Packages
+ 6105ca2c69efd897f4b3d845a7543944aa355e068374ded44d84e4ad5908dd011a3a62a0c3983970b398977ead04908b5b1be6add8be3f9d9fd7752d5d3f8aa6     2251 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQSnfwwZcgCn1NFV7tmaxDpxtAhdSwUCaxnEpBsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQmsQ6cbQIXUsOKwD9H5+poEIj2VngNaDpYrBH
-uPaOGdXFIFtr+9vI2e7zXEABAOLlpWC8jR03J/0dHWBtoNi4V/XAA1fzI0FHVjk8
-rAYL
-=OloR
+iJEEARYKADkWIQSnfwwZcgCn1NFV7tmaxDpxtAhdSwUCax6gSRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQmsQ6cbQIXUvI8gD/fl7vOvGh2/r+OGE2dyDN
+SNiq9By6jAp/SnwwaXvKFrkBAOO5at/Arim/pTJRay3BOwaxncyIhwuzP5hgVXzG
+/p8E
+=3v8l
 -----END PGP SIGNATURE-----
