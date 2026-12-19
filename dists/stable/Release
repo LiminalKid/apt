@@ -2,19 +2,19 @@ Origin: Liminal Kid
 Label: Liminal Kid
 Suite: stable
 Codename: stable
-Date: Sun, 13 Dec 2026 21:03:11 GMT
+Date: Sat, 19 Dec 2026 23:08:43 GMT
 Architectures: arm64
 Components: main
 Description: Liminal Kid's apps for sndstation handhelds
 MD5Sum:
- 9a9c7a3787e8a0b7cdca293871396154    15333 main/binary-arm64/Packages
- 6882b82665671cb7e69d4fd60fde7f5d     2358 main/binary-arm64/Packages.gz
+ 23db194b6df9ef9acd2057ebc04b91fa    16237 main/binary-arm64/Packages
+ 725696db5e772ee1ed3b9bbe09b3bfee     2464 main/binary-arm64/Packages.gz
 SHA1:
- 7507d63f9b5af42e17a6de7e15c2a160c48e3964    15333 main/binary-arm64/Packages
- 7cc6c38e7ca3fad4ef59b8e7dbe946a2456de63c     2358 main/binary-arm64/Packages.gz
+ d199f6e7f1a004a142641fe82394e835b143a6fb    16237 main/binary-arm64/Packages
+ 4261f088a17089d7725d2ec5bdcbcfff6f274484     2464 main/binary-arm64/Packages.gz
 SHA256:
- 5d5554335c33c7b1aa2b06918ff95f96c213c60436e1b03043f15f4e861e3106    15333 main/binary-arm64/Packages
- bb5e848033de2d3a18b1b0fdaf5c12b5909a1d4914d4c735e036fa18397d9b57     2358 main/binary-arm64/Packages.gz
+ 108c6e27fd49c5648ec864a2d0479e4065a2a325eb21d66b5274405946f0e995    16237 main/binary-arm64/Packages
+ cb7679656a857c203a24d3e11db86dee4a60f7da61bcbcee20282e988cdfe728     2464 main/binary-arm64/Packages.gz
 SHA512:
- e287e5a8aefcacecefe1046bf9d7882f47a7561ae55a0aa17f5bb7bfd1c3bb8390cf9310763520cfbd8839fad631f71e5fbc7736d3b1b815d139c021c6183844    15333 main/binary-arm64/Packages
- c14fd378fb3b934bf7bf897a687c7e723c492557cdb90e4254543c936349df06bf39a3ea479233a642a9a152d0add133b6862abd0ce586353a0d93dc02d41914     2358 main/binary-arm64/Packages.gz
+ 45ef3129d4a0e8c2080378df66a9fb42e04a951c1d99e7a6a0051ac89c1460226bad6546e477a3879da8ca2b8f15ba7bda11806a6ddb16e0d1ef312c3c07e8f1    16237 main/binary-arm64/Packages
+ 0871079ed9c955c7d83c2e10a852ffd166143b64d92a592d06e25e7a0e190a98c0ebd77dec6b54f17ff55a4c2d481204364220ec30472ee46ad9b863420afeb4     2464 main/binary-arm64/Packages.gz
